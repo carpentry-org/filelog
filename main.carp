@@ -1,4 +1,4 @@
-(load "git@github.com:carpentry-org/file@0.3.0")
+(load "git@github.com:carpentry-org/file@0.4.2")
 (load "git@github.com:carpentry-org/log@0.2.0")
 
 (defmodule FileLog
